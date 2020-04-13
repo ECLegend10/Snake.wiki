@@ -61,3 +61,5 @@ If it doesn’t consume any food, the snake will continue moving and whitespaces
 5. The game can have a leaderboard page that shows all the high scores from every attempt by the player.
 6. The game can include a “monster” entity, which will move around the map and the player has to avoid it. This can enhance the difficulty of the game. 
 
+## **List of Changes in file**
+1. Code documentation is added to the file.
