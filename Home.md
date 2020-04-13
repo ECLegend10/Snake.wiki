@@ -1,7 +1,7 @@
 # Welcome to the Snake wiki!
 
 ## **About Snake**
-Snake is a simple computer game program that requires the users to control a "snake" in the screen to obtain as many "apples" that is spawned in the map. As the "snake" consumes each "apple", the length of the snake will increase and thus, making it harder for the user to control. If the user hits a wall or any part of its body, the game would end.
+Snake is a simple computer game program that requires the users to control a "snake" in the screen to obtain as many "apples" spawned in the map. As the "snake" consumes each "apple", the length of the snake will increase and thus, making it harder for the user to control. If the user hits a wall or any part of its body, the game would end.
 
 ## **Code Explanation**
 The program starts off by initialising all the variables needed by various components of the program. As the program would utilise coordinates to place certain elements on the terminal, a new composite Datatype called Position was created, which contains 2 integer variables, dictating the position in rows and columns. The implementation can be seen below:
@@ -37,7 +37,7 @@ To determine if the snake “consumes” the food, the program checks if the pos
 
 [[https://github.com/ECLegend10/Snake/blob/master/CodeScreenshots/SnakeConsumeFood.png]]
 
-If the food is not consumed before the given time limit, set in the “foodDisappearTime” variable, the position of the food would randomised again and the the variable “lastFoodTime” is reset.
+If the food is not consumed before the given time limit, set in the “foodDisappearTime” variable, the position of the food would randomised again and the variable “lastFoodTime” is reset.
 
 [[https://github.com/ECLegend10/Snake/blob/master/CodeScreenshots/FoodTimeout.png]]
 
