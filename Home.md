@@ -47,8 +47,11 @@ If it doesn’t consume any food, the snake will continue moving and whitespaces
 
 
 ## **List of Functional Issues**
-
-
+1. The game starts upon launching. Should have a welcome screen and wait for players to press starts.
+2. The program terminates upon players losing (e.g. hit onto obstacle). Should have an end screen. 
+3. Users are able to key in character into the console when "food" appears (@_). 
+4. Sometimes "food" appears very far away from the snake, makes the snake impossible to get to the food.
+5. When the snake moves horizontally, the body is longer than when it moves vertically.
 
 ## **List of extension ideas**
 
