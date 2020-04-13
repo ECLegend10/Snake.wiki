@@ -53,5 +53,11 @@ If it doesn’t consume any food, the snake will continue moving and whitespaces
 4. Sometimes "food" appears very far away from the snake, makes the snake impossible to get to the food.
 5. When the snake moves horizontally, the body is longer than when it moves vertically.
 
-## **List of extension ideas**
+## **List of Extensions Ideas and New Features**
+1. Before entering the actual game, a welcome screen could be prompted and there are several buttons such as the “Play” button, “Help” button and “Exit” button. Therefore, the player has more flexibility when playing the game.
+2. When the player loses, a result screen could be prompted and shows the player’s points in the current game. Besides that, “Replay” button and “Back to Main Menu” button are also prepared in the result screen.
+3. An additional symbol, such as “+” symbol, can be added into the game to improve the snake’s movement.
+4. This game could also be implemented as a 2-player game when another snake is added and it is controlled using WASD keys.
+5. The game can have a leaderboard page that shows all the high scores from every attempt by the player.
+6. The game can include a “monster” entity, which will move around the map and the player has to avoid it. This can enhance the difficulty of the game. 
 
