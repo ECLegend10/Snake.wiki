@@ -63,3 +63,4 @@ If it doesn’t consume any food, the snake will continue moving and whitespaces
 
 ## **List of Changes in file**
 1. Code documentation is added to the file.
+2. In Program.cs, made initialization of snake, obstacles and food into functions. (Ben)
