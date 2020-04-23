@@ -63,4 +63,13 @@ If it doesn’t consume any food, the snake will continue moving and whitespaces
 
 ## **List of Changes in file**
 1. Code documentation is added to the file.
-2. In Program.cs, made initialization of snake, obstacles and food into functions. (Ben)
+2. Fixed game over text repositioned.
+3. Added Winning requirements.
+4. Added sound effect.
+5. Reduced the default length of the snake.
+6. Display and update score during gameplay.
+7. Made the food stay longer. 
+8. Randomised initialisation of 5 obstacles when the game starts.
+9. Implement a pause screen after the game ends. 
+10. The score of the user can be recorded in the text file.
+11. In Program.cs, made initialization of snake, obstacles and food into functions. (Ben)
